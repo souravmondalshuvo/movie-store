@@ -80,7 +80,7 @@
                   </td>
                   <td class="text-body-secondary" x-text="movie.index"></td>
                   <td><img class="still" :src="`/clips/${titleShot(movie).clip}.jpg`" alt="" loading="lazy" /></td>
-                  <td class="movie-title" :style="{ fontFamily: titleShot(movie).font }" x-text="movie.title"></td>
+                  <td class="movie-title" x-text="movie.title"></td>
                   <td x-text="movie.actors.join(', ')"></td>
                   <td x-text="movie.year"></td>
                   <td class="text-nowrap" x-text="movie.genre"></td>
