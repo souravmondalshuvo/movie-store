@@ -10,7 +10,7 @@ class MovieReviews extends HTMLElement {
 
 function createReview({ author, text }) {
   const review = createElement('blockquote', 'review', text);
-  review.append(createElement('footer', 'text-secondary', author));
+  review.append(createElement('footer', 'text-body-secondary', author));
   return review;
 }
 
