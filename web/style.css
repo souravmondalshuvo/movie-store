@@ -103,10 +103,10 @@
   object-fit: cover;
 }
 
-/* Every title is set in the font of its trailer. */
 .movie-title {
-  font-size: 1.6rem;
-  line-height: 1.1;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
 }
 
 .details {
