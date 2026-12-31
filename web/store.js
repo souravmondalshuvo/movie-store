@@ -7,7 +7,7 @@ const randomSeed = () => crypto.getRandomValues(new BigUint64Array(1))[0].toStri
 // The state of the page. The table shows one page, the gallery keeps adding pages.
 export const store = () => ({
   regions: [],
-  region: 'en-US',
+  region: '',
   seed: '20270101',
   likes: 3.7,
   reviews: 2.5,
@@ -22,11 +22,12 @@ export const store = () => ({
   titleShot: (movie) => movie.trailer.shots.at(-1),
 
   async init() {
+    this.regions = await getRegions();
+    this.region = this.regions[0].id;
     for (const parameter of ['region', 'seed', 'likes', 'reviews', 'view']) {
       this.$watch(parameter, () => this.restart());
     }
     this.restart();
-    this.regions = await getRegions();
   },
 
   restart() {
