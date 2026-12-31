@@ -37,6 +37,6 @@ npm start
 
 Then open http://localhost:3000. Run the tests with `npm test`.
 
-## Film credits
+## Credits
 
-The trailers use short clips from open and public domain films. See [clips/CREDITS.md](clips/CREDITS.md).
+The trailers use short clips from open and public domain films and recordings of real instruments. See [CREDITS.md](CREDITS.md).
