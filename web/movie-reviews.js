@@ -2,11 +2,13 @@
 class MovieReviews extends HTMLElement {
   show({ likes, reviews }) {
     this.replaceChildren(
-      createElement('p', 'fw-semibold mb-2', `♥ ${likes} likes · ${reviews.length} reviews`),
+      createElement('p', 'fw-semibold mb-2', `♥ ${count(likes, 'like')} · ${count(reviews.length, 'review')}`),
       ...reviews.map(createReview),
     );
   }
 }
+
+const count = (number, word) => `${number} ${word}${number === 1 ? '' : 's'}`;
 
 function createReview({ author, text }) {
   const review = createElement('blockquote', 'review', text);
