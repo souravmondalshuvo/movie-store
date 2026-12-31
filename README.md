@@ -23,7 +23,7 @@ The server builds each page in memory and stores nothing.
 
 ## Add a region
 
-Copy a file in `locales/`, translate it and name it after the region, for example `fr-FR.json`. No code changes are needed.
+Copy a file in `locales/`, translate it and name it after the region, for example `fr-FR.json`. Its `order` sets the place in the list; the page starts with the first region. No code changes are needed.
 
 ## Run it
 
