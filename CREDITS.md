@@ -1,8 +1,10 @@
-# Film credits
+# Credits
+
+## Films
 
 The clips are short cuts from these films, taken from the Internet Archive. They were cropped, resized and stripped of sound.
 
-## Creative Commons Attribution
+### Creative Commons Attribution
 
 | Film | Author | Licence |
 | --- | --- | --- |
@@ -13,7 +15,7 @@ The clips are short cuts from these films, taken from the Internet Archive. They
 | [Sintel](https://archive.org/details/Sintel) | Blender Foundation | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | [Tears of Steel](https://archive.org/details/Tears-of-Steel) | Blender Foundation | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
-## Public domain in the USA
+### Public domain in the USA
 
 - [Angel and the Badman](https://archive.org/details/angel_and_the_badman) (1947)
 - [D.O.A.](https://archive.org/details/doa_1949) (1949)
@@ -23,3 +25,7 @@ The clips are short cuts from these films, taken from the Internet Archive. They
 - [Night of the Living Dead](https://archive.org/details/Night.Of.The.Living.Dead_1080p) (1968)
 - [Royal Wedding](https://archive.org/details/royal_wedding) (1951)
 - [Teenagers from Outer Space](https://archive.org/details/TeenagersFromOuterSpace1959) (1959)
+
+## Music
+
+The instruments are recorded notes from [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) by [nbrosowsky](https://github.com/nbrosowsky), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The notes were shortened, tuned and evened out in volume.
