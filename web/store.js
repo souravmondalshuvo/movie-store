@@ -19,6 +19,7 @@ export const store = () => ({
   watching: false,
   request: null,
   randomSeed,
+  titleShot: (movie) => movie.trailer.shots.at(-1),
 
   async init() {
     for (const parameter of ['region', 'seed', 'likes', 'reviews', 'view']) {
