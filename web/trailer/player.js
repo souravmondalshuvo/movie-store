@@ -1,7 +1,7 @@
 import { Application, Container, Graphics } from 'pixi.js';
 import { OldFilmFilter } from 'pixi-filters';
 import gsap from 'gsap';
-import { Player } from 'tone';
+import { Player, start as startSound } from 'tone';
 import { renderMusic } from './music.js';
 import { createScene, WIDTH, HEIGHT } from './scene.js';
 import { animateText } from './titles.js';
@@ -18,6 +18,8 @@ let stopCurrent = () => {};
 
 // Plays a trailer inside the element and returns a function that stops it.
 export async function playTrailer(element, trailer, onEnd) {
+  // Safari allows sound only when it starts right after the click.
+  startSound();
   stopCurrent();
   let stopped = false;
   const cleanUps = [onEnd];
