@@ -8,9 +8,9 @@
     <script type="module" src="./main.js"></script>
   </head>
   <body x-data="store" x-cloak>
-    <header class="toolbar sticky-top">
-      <div class="container-xl d-flex align-items-center gap-3 py-2">
-        <h1 class="fs-5 m-0 text-nowrap"><img src="/logo.svg" alt="" width="26" height="26" /> Movie Store</h1>
+    <header class="marquee sticky-top" data-bs-theme="light">
+      <div class="page d-flex align-items-center gap-4">
+        <h1 class="brand">Movie Store</h1>
 
         <label class="field">
           <span>Region</span>
@@ -25,15 +25,16 @@
           <label for="seed">Seed</label>
           <div class="input-group input-group-sm flex-nowrap">
             <input id="seed" class="form-control seed" inputmode="numeric" maxlength="30" x-model.debounce.200ms="seed" />
-            <button class="btn btn-outline-secondary" type="button" title="Random seed" @click="seed = randomSeed()">
+            <button class="btn btn-outline-dark" type="button" title="Random seed" @click="seed = randomSeed()">
               <i class="bi bi-shuffle"></i>
             </button>
           </div>
         </div>
 
         <label class="field flex-grow-1">
-          <span>Likes <output x-text="Number(likes).toFixed(1)"></output></span>
+          <span>Likes</span>
           <input class="form-range" type="range" min="0" max="10" step="0.1" x-model.debounce.50ms="likes" />
+          <output class="likes" x-text="Number(likes).toFixed(1)"></output>
         </label>
 
         <label class="field">
@@ -42,26 +43,27 @@
         </label>
 
         <div class="btn-group btn-group-sm" role="group" aria-label="View">
-          <button class="btn btn-outline-warning" :class="view === 'table' && 'active'" title="Table" @click="view = 'table'">
+          <button class="btn btn-outline-dark" :class="view === 'table' && 'active'" title="Table" @click="view = 'table'">
             <i class="bi bi-table"></i>
           </button>
-          <button class="btn btn-outline-warning" :class="view === 'gallery' && 'active'" title="Gallery" @click="view = 'gallery'">
+          <button class="btn btn-outline-dark" :class="view === 'gallery' && 'active'" title="Gallery" @click="view = 'gallery'">
             <i class="bi bi-grid-fill"></i>
           </button>
         </div>
       </div>
     </header>
 
-    <main class="container-xl py-4">
+    <main class="page py-4">
       <p class="alert alert-warning" x-show="error" x-text="error"></p>
 
       <template x-if="view === 'table'">
-        <section>
-          <table class="table table-hover align-middle">
+        <section class="overflow-x-auto">
+          <table class="table table-hover align-middle mb-4">
             <thead>
               <tr>
                 <th></th>
                 <th>#</th>
+                <th></th>
                 <th>Title</th>
                 <th>Actors</th>
                 <th>Year</th>
@@ -76,15 +78,16 @@
                       <i class="bi" :class="open ? 'bi-chevron-up' : 'bi-chevron-down'"></i>
                     </button>
                   </td>
-                  <td class="text-secondary" x-text="movie.index"></td>
-                  <td class="fw-semibold" x-text="movie.title"></td>
+                  <td class="text-body-secondary" x-text="movie.index"></td>
+                  <td><img class="still" :src="`/clips/${titleShot(movie).clip}.jpg`" alt="" loading="lazy" /></td>
+                  <td class="movie-title" :style="{ fontFamily: titleShot(movie).font }" x-text="movie.title"></td>
                   <td x-text="movie.actors.join(', ')"></td>
                   <td x-text="movie.year"></td>
-                  <td><span class="badge text-bg-secondary" x-text="movie.genre"></span></td>
+                  <td class="text-nowrap" x-text="movie.genre"></td>
                 </tr>
                 <template x-if="open">
                   <tr>
-                    <td colspan="6">
+                    <td colspan="7">
                       <div class="details">
                         <movie-trailer x-effect="$el.show(movie.trailer)"></movie-trailer>
                         <movie-reviews x-effect="$el.show(movie)"></movie-reviews>
@@ -97,9 +100,9 @@
           </table>
 
           <nav class="d-flex justify-content-center align-items-center gap-3" aria-label="Pages">
-            <button class="btn btn-outline-warning" :disabled="page === 1" @click="goTo(page - 1)">Previous</button>
+            <button class="btn btn-outline-light" :disabled="page === 1" @click="goTo(page - 1)">Previous</button>
             <span>Page <span x-text="page"></span></span>
-            <button class="btn btn-outline-warning" @click="goTo(page + 1)">Next</button>
+            <button class="btn btn-outline-light" @click="goTo(page + 1)">Next</button>
           </nav>
         </section>
       </template>
@@ -112,11 +115,11 @@
                 <movie-trailer x-effect="$el.show(movie.trailer)"></movie-trailer>
                 <div class="card-body">
                   <h2 class="fs-6 mb-1">
-                    <span class="text-secondary" x-text="movie.index"></span> <span x-text="movie.title"></span>
+                    <span class="text-body-secondary" x-text="movie.index"></span> <span x-text="movie.title"></span>
                   </h2>
-                  <p class="small text-secondary mb-2" x-text="`${movie.year} · ${movie.genre}`"></p>
+                  <p class="small text-body-secondary mb-2" x-text="`${movie.year} · ${movie.genre}`"></p>
                   <p class="small mb-2" x-text="movie.actors.join(', ')"></p>
-                  <button class="btn btn-sm btn-outline-secondary" :aria-expanded="open" @click="open = !open">
+                  <button class="btn btn-sm btn-outline-light" :aria-expanded="open" @click="open = !open">
                     Likes and reviews <i class="bi" :class="open ? 'bi-chevron-up' : 'bi-chevron-down'"></i>
                   </button>
                   <template x-if="open">
@@ -127,7 +130,7 @@
             </template>
           </div>
           <div class="text-center p-4" x-show="movies.length" x-intersect:enter.margin.600px="watching = true; loadMore()" x-intersect:leave.margin.600px="watching = false">
-            <div class="spinner-border text-warning"></div>
+            <div class="spinner-border"></div>
           </div>
         </section>
       </template>
