@@ -1,5 +1,6 @@
 {
   "name": "Deutsch (Deutschland)",
+  "order": 2,
   "fakerLocales": ["de"],
   "genre": {
     "horror": "Horror",
