@@ -1,5 +1,6 @@
 {
   "name": "English (USA)",
+  "order": 1,
   "fakerLocales": ["en_US", "en"],
   "person": {
     "first_name": {
