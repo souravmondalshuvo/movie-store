@@ -1,0 +1,74 @@
+{
+  "horror": {
+    "tempo": { "min": 120, "max": 130 },
+    "scales": ["phrygian", "harmonicMinor"],
+    "leads": ["bell", "strings"],
+    "fonts": ["Creepster", "Special Elite", "Cinzel"],
+    "transitions": ["glitch", "dip", "flash", "cut"],
+    "animations": ["flicker", "blur", "type"],
+    "tints": ["#b8c8d8", "#c8b0b0", "#a8c0b0", "#d0d0d8"]
+  },
+  "thriller": {
+    "tempo": { "min": 125, "max": 140 },
+    "scales": ["minor", "harmonicMinor"],
+    "leads": ["strings", "pulse"],
+    "fonts": ["Oswald", "Special Elite", "Bebas Neue"],
+    "transitions": ["cut", "dip", "glitch", "zoom"],
+    "animations": ["type", "track", "slam"],
+    "tints": ["#b8c4dc", "#d8c8a8", "#c0ccc8", "#d8d8d8"]
+  },
+  "scifi": {
+    "tempo": { "min": 130, "max": 145 },
+    "scales": ["minor", "dorian"],
+    "leads": ["pulse", "bell"],
+    "fonts": ["Orbitron", "Audiowide", "Bebas Neue"],
+    "transitions": ["glitch", "zoom", "flash", "cut"],
+    "animations": ["flicker", "track", "slam"],
+    "tints": ["#a8d0f0", "#a8e0d8", "#c8b8f0", "#e8c8b0"]
+  },
+  "fantasy": {
+    "tempo": { "min": 120, "max": 132 },
+    "scales": ["dorian", "minor"],
+    "leads": ["strings", "brass"],
+    "fonts": ["Cinzel", "Uncial Antiqua", "Playfair Display"],
+    "transitions": ["fade", "dip", "zoom", "flash"],
+    "animations": ["blur", "rise", "track"],
+    "tints": ["#f0dcb8", "#c8d8f0", "#d8e8c0", "#e8c8d8"]
+  },
+  "western": {
+    "tempo": { "min": 122, "max": 136 },
+    "scales": ["dorian", "minor"],
+    "leads": ["pluck", "brass"],
+    "fonts": ["Rye", "Sancreek", "Oswald"],
+    "transitions": ["cut", "slide", "dip", "flash"],
+    "animations": ["slam", "rise", "track"],
+    "tints": ["#f0d0a0", "#e8c0a0", "#e0d8c0", "#f0c890"]
+  },
+  "comedy": {
+    "tempo": { "min": 136, "max": 150 },
+    "scales": ["major", "mixolydian"],
+    "leads": ["pluck", "bell"],
+    "fonts": ["Bangers", "Lilita One", "Luckiest Guy"],
+    "transitions": ["slide", "zoom", "flash", "cut"],
+    "animations": ["bounce", "slam", "rise"],
+    "tints": ["#fff0d0", "#f0f0ff", "#ffe0d8", "#e8ffe8"]
+  },
+  "romance": {
+    "tempo": { "min": 120, "max": 128 },
+    "scales": ["major", "lydian"],
+    "leads": ["strings", "bell"],
+    "fonts": ["Playfair Display", "Great Vibes", "Cinzel"],
+    "transitions": ["fade", "dip", "slide"],
+    "animations": ["blur", "rise", "track"],
+    "tints": ["#ffd8d0", "#ffe8c8", "#f0d8f0", "#f8e8e0"]
+  },
+  "animation": {
+    "tempo": { "min": 138, "max": 150 },
+    "scales": ["major", "lydian"],
+    "leads": ["bell", "pluck"],
+    "fonts": ["Lilita One", "Luckiest Guy", "Bangers"],
+    "transitions": ["slide", "zoom", "fade", "flash"],
+    "animations": ["bounce", "rise", "slam"],
+    "tints": ["#ffffff", "#fff4d8", "#e0f4ff", "#ffe8f4"]
+  }
+}
