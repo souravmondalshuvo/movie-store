@@ -1,0 +1,311 @@
+{
+  "name": "Deutsch (Deutschland)",
+  "fakerLocales": ["de"],
+  "genre": {
+    "horror": "Horror",
+    "thriller": "Thriller",
+    "scifi": "Science-Fiction",
+    "fantasy": "Fantasy",
+    "western": "Western",
+    "comedy": "Komödie",
+    "romance": "Liebesfilm",
+    "animation": "Animationsfilm"
+  },
+  "horror": {
+    "title": [
+      "{{horror.place}} der {{horror.dead}}",
+      "Das Grauen von {{horror.town}}",
+      "Die {{horror.dead}} von {{horror.town}}",
+      "{{horror.number}} Nächte in {{horror.town}}",
+      "{{horror.forbidden}}",
+      "Der Fluch der Familie {{person.lastName}}",
+      "Die {{horror.adjective}} {{horror.feminine}}",
+      "Das {{horror.adjective}} {{horror.neuter}}",
+      "Der {{horror.adjective}} {{horror.masculine}}",
+      "Was in {{horror.town}} geschah"
+    ],
+    "place": ["Das Haus", "Die Nacht", "Der Friedhof", "Die Insel", "Der Wald", "Das Schloss", "Die Stunde", "Der Keller", "Das Lied", "Die Rückkehr"],
+    "dead": ["Toten", "Verdammten", "Vergessenen", "Namenlosen", "Schlaflosen", "Ertrunkenen", "Hungrigen", "Gesichtslosen", "Begrabenen", "Flüsternden"],
+    "town": ["Rabenstein", "Schwarzwasser", "Totenmoor", "Krähenfeld", "Finsterwalde", "Aschental", "Dornbach", "Wolfsgrund", "Nebelhain", "Grauental"],
+    "number": ["Drei", "Fünf", "Sieben", "Neun", "Dreizehn"],
+    "forbidden": ["Öffne nicht die Tür", "Schau nicht zurück", "Geh nicht in den Keller", "Sag nicht ihren Namen", "Mach das Licht nicht aus", "Weck die Kinder nicht", "Bleib nicht über Nacht", "Folge nicht der Musik"],
+    "adjective": ["flüsternde", "blutige", "verfluchte", "schlaflose", "vergessene", "leere", "bleiche", "letzte", "schwarze", "stumme"],
+    "feminine": ["Kapelle", "Puppe", "Gruft", "Braut", "Anstalt", "Mühle", "Witwe", "Kammer"],
+    "neuter": ["Kinderzimmer", "Waisenhaus", "Internat", "Spiegelbild", "Grab", "Hotel", "Dorf", "Ritual"],
+    "masculine": ["Dachboden", "Brunnen", "Leuchtturm", "Gast", "Nachbar", "Totengräber", "Spiegel", "Priester"],
+    "taglines": [
+      ["Manche Türen", "bleiben besser zu"],
+      ["Niemand wohnt dort", "niemand Lebendiges"],
+      ["Du kannst fliehen", "es kommt mit"],
+      ["Die Nacht ist lang", "und sie hat Hunger"],
+      ["Sie hörte ihn atmen", "in den Wänden"],
+      ["Zähl die Kinder", "zähl noch einmal"],
+      ["Sie begruben die Wahrheit", "sie blieb nicht unten"],
+      ["Lass das Licht an", "es hilft dir nicht"]
+    ]
+  },
+  "thriller": {
+    "title": [
+      "Der {{thriller.adjective}} {{thriller.masculine}}",
+      "Die {{thriller.adjective}} {{thriller.feminine}}",
+      "Der Fall {{person.lastName}}",
+      "Die Akte {{person.lastName}}",
+      "Tod in {{title.city}}",
+      "Mitternacht in {{title.city}}",
+      "{{thriller.number}} {{thriller.time}} bis Mitternacht",
+      "Kein {{thriller.nothing}} für {{person.lastName}}",
+      "Der Mann, der {{thriller.deed}}",
+      "Die Frau, die {{thriller.deed}}"
+    ],
+    "adjective": ["letzte", "perfekte", "stille", "falsche", "zweite", "kalte", "geheime", "verschwundene", "tödliche", "unsichtbare"],
+    "masculine": ["Zeuge", "Verdacht", "Informant", "Komplize", "Plan", "Mörder", "Anruf", "Verrat", "Auftrag", "Fremde"],
+    "feminine": ["Zeugin", "Spur", "Lüge", "Geisel", "Wahrheit", "Beichte", "Verräterin", "Rache", "Verschwörung", "Nacht"],
+    "number": ["Zwei", "Fünf", "Sieben", "Zehn", "Zwölf"],
+    "time": ["Minuten", "Stunden", "Schritte", "Straßen", "Anrufe"],
+    "nothing": ["Alibi", "Ausweg", "Zeuge", "Erbarmen", "Beweis", "Entkommen", "Schlaf", "Morgen"],
+    "deed": ["zu viel wusste", "zweimal starb", "nie schlief", "alles sah", "zurückkam", "verschwand", "zu lange schwieg", "nicht log"],
+    "taglines": [
+      ["Jeder hat ein Alibi", "keiner sagt die Wahrheit"],
+      ["Vertraue niemandem", "am wenigsten ihr"],
+      ["Ein Anruf", "ändert alles"],
+      ["Sie hat Zeit bis Mitternacht", "es ist 23:42 Uhr"],
+      ["Der Fall war gelöst", "bis heute"],
+      ["Zwei kennen das Geheimnis", "einer lügt"],
+      ["Die Polizei sucht ihn", "die Mörder finden ihn"],
+      ["Das perfekte Verbrechen", "braucht das perfekte Opfer"]
+    ]
+  },
+  "scifi": {
+    "title": [
+      "Rückkehr nach {{scifi.world}}",
+      "{{scifi.place}} {{scifi.code}}",
+      "Das letzte Signal von {{scifi.world}}",
+      "Der {{scifi.world}}-{{scifi.event}}",
+      "Die {{scifi.beings}} von {{scifi.world}}",
+      "Aufstand der {{scifi.beings}}",
+      "Jenseits von {{scifi.world}}",
+      "{{scifi.number}} Jahre bis {{scifi.world}}",
+      "Projekt {{scifi.world}}",
+      "Träumen {{scifi.beings}} von der Erde?"
+    ],
+    "world": ["Europa", "Kepler", "Proxima", "Titan", "Andromeda", "Wega", "Orion", "Kallisto", "Neu-Terra", "Epsilon", "Triton", "Cygnus"],
+    "place": ["Station", "Sektor", "Orbit", "Kolonie", "Außenposten", "Galaxie", "Reaktor", "Raumhafen"],
+    "code": ["Null", "Neun", "Omega", "X", "Dreizehn", "Echo", "Sieben", "47", "Delta"],
+    "event": ["Zwischenfall", "Aufstand", "Exodus", "Versuch", "Befehl", "Kontakt", "Code", "Effekt"],
+    "beings": ["Maschinen", "Klone", "Androiden", "Roboter", "Siedler", "Navigatoren", "Kinder", "Ingenieure"],
+    "number": ["Neun", "Vierzig", "Hundert", "Drei", "Tausend", "Zwölf"],
+    "taglines": [
+      ["Wir suchten nach Leben", "es suchte nach uns"],
+      ["Sie bauten einen Verstand", "er traf eine Wahl"],
+      ["Das Signal ist alt", "der Sender nicht"],
+      ["Die Zeit ist zerbrochen", "jemand war es"],
+      ["Die Sterne erloschen", "einer nach dem anderen"],
+      ["Er erwachte", "dreihundert Jahre zu spät"],
+      ["Die Maschinen gehorchten", "bis heute"],
+      ["Es gibt kein Zurück", "nur hindurch"]
+    ]
+  },
+  "fantasy": {
+    "title": [
+      "{{fantasy.hero}} von {{fantasy.realm}}",
+      "{{fantasy.hero}} und der {{fantasy.adjective}} {{fantasy.creature}}",
+      "Der letzte {{fantasy.creature}}",
+      "{{fantasy.relic}} von {{fantasy.realm}}",
+      "Das Lied von {{fantasy.realm}}",
+      "Die Legende von {{fantasy.realm}}",
+      "{{fantasy.realm}}: {{fantasy.relic}}",
+      "{{fantasy.realm}}: Der {{fantasy.adjective}} {{fantasy.creature}}",
+      "Der {{fantasy.adjective}} {{fantasy.creature}}",
+      "Das Reich der {{fantasy.beings}}"
+    ],
+    "hero": ["Die Hexe", "Der Ritter", "Die Erbin", "Der Wanderer", "Die Zauberin", "Die Jägerin", "Der König", "Die Königin", "Der Schmied", "Der Lehrling"],
+    "creature": ["Drache", "Wolf", "Greif", "Phönix", "Rabe", "Riese", "Hirsch", "Golem", "Falke", "Bär"],
+    "adjective": ["silberne", "goldene", "eiserne", "gläserne", "schwarze", "weiße", "brennende", "schlafende", "uralte", "einsame"],
+    "relic": ["Die Krone", "Das Schwert", "Der Thron", "Der Schwur", "Der Schlüssel", "Die Prophezeiung", "Das Amulett", "Die Laterne", "Das Horn", "Das Tor"],
+    "realm": ["Falkenhain", "Rabenfels", "Sturmwacht", "Nebelwald", "Silbertal", "Dornenburg", "Winterstein", "Mondsee", "Eichenhall", "Hohenfels"],
+    "beings": ["Drachen", "Riesen", "Elfen", "Raben", "Wölfe", "Schatten", "Zauberer", "Hexen", "Zwerge"],
+    "taglines": [
+      ["Der Drache erinnert sich", "das Königreich hat vergessen"],
+      ["Eine Krone ging verloren", "ein Mädchen wurde gefunden"],
+      ["Magie hat ihren Preis", "sie hat ihn bezahlt"],
+      ["Wenn der Winter erwacht", "erheben sich Legenden"],
+      ["Das Schwert zerbrach", "der Schwur nicht"],
+      ["Er suchte ein Zuhause", "er fand einen Thron"],
+      ["Jede Legende", "beginnt mit einer Lüge"],
+      ["Der Wald lebt", "und er ist zornig"]
+    ]
+  },
+  "western": {
+    "title": [
+      "Der {{western.adjective}} {{western.person}}",
+      "{{western.number}} {{western.stuff}} für {{person.lastName}}",
+      "Der {{western.person}} aus {{western.town}}",
+      "Duell in {{western.town}}",
+      "Der letzte Zug nach {{western.town}}",
+      "Für eine Handvoll {{western.stuff}}",
+      "Spiel mir das Lied von {{western.town}}",
+      "{{western.town}} kennt kein Erbarmen",
+      "Zwei {{western.pair}} reiten nach {{western.town}}",
+      "Sonnenuntergang über {{western.town}}"
+    ],
+    "adjective": ["einsame", "namenlose", "furchtlose", "ehrliche", "gesuchte", "rastlose", "wilde", "schweigsame", "letzte"],
+    "person": ["Revolverheld", "Sheriff", "Kopfgeldjäger", "Marshal", "Prediger", "Spieler", "Totengräber", "Rancher", "Cowboy"],
+    "town": ["Dry Creek", "Red Mesa", "Copper Canyon", "Broken Spur", "Silver Gulch", "Coyote Springs", "Laredo Wells", "Dead Horse Pass"],
+    "stuff": ["Kugeln", "Silberdollar", "Pferde", "Gräber", "Asse", "Goldstücke", "Patronen", "Särge"],
+    "number": ["Drei", "Fünf", "Sechs", "Sieben", "Neun", "Zehn"],
+    "pair": ["Halunken", "Brüder", "Gesetzlose", "Schwestern", "Fremde", "Sturköpfe", "Schurken"],
+    "taglines": [
+      ["Hier endet das Gesetz", "hier beginnt er"],
+      ["Eine Stadt", "eine letzte Kugel"],
+      ["Er kam wegen des Goldes", "er blieb aus Rache"],
+      ["Der Sheriff ist tot", "es lebe der Gesetzlose"],
+      ["Bei Sonnenuntergang", "fällt einer"],
+      ["Hier draußen", "kostet Gnade extra"],
+      ["Sie nahmen sein Pferd", "das war ein Fehler"],
+      ["Die Wüste behält", "was sie tötet"]
+    ]
+  },
+  "comedy": {
+    "title": [
+      "Hilfe, {{comedy.relative}} ist {{comedy.job}}!",
+      "{{comedy.number}} {{comedy.crowd}} und {{comedy.object}}",
+      "{{person.firstName}} und {{person.firstName}} fahren nach {{title.city}}",
+      "Hilfe, {{comedy.relative}} {{comedy.disaster}}!",
+      "Wer hat {{person.firstName}} eingeladen?",
+      "{{person.firstName}} allein in {{title.city}}",
+      "Zum Teufel mit {{person.firstName}}",
+      "{{comedy.crowd}} küsst man nicht",
+      "{{comedy.crowd}} sind auch nur Menschen",
+      "{{person.firstName}}, {{person.firstName}} und {{comedy.object}}"
+    ],
+    "relative": ["meine Oma", "mein Schwager", "meine Ex", "mein Onkel", "mein Mitbewohner", "meine Schwiegermutter", "mein Chef", "mein Nachbar"],
+    "job": ["Geheimagent", "Zahnarzt", "Astronaut", "Klempner", "Bürgermeister", "Zauberer", "Bademeister", "Yogalehrer"],
+    "crowd": ["Brautjungfern", "Väter", "Praktikanten", "Mitbewohner", "Opas", "Anwälte", "Nachbarn", "Köche", "Touristen", "Schwiegermütter"],
+    "number": ["Zwei", "Drei", "Vier", "Fünf", "Sieben", "Zwölf"],
+    "object": ["ein Lama", "ein Goldfisch", "ein Wohnmobil", "ein Waffeleisen", "eine Posaune", "eine Hochzeitstorte", "ein Waschbär", "eine Gans"],
+    "disaster": ["zieht ein", "heiratet", "kocht", "kann alles", "hat gewonnen", "bleibt länger", "macht Urlaub", "will tanzen"],
+    "taglines": [
+      ["Er hatte nur eine Aufgabe", "er vergaß sie"],
+      ["Die Hochzeit ist perfekt", "bis auf den Bräutigam"],
+      ["Familie ist für immer", "leider"],
+      ["Was soll schon schiefgehen?", "alles"],
+      ["Sie hat einen Plan", "keinen guten"],
+      ["Zwei beste Freunde", "ein winziges Auto"],
+      ["Eine kleine Lüge", "wird sehr groß"],
+      ["Der Chef ist weg", "die Ziege nicht"]
+    ]
+  },
+  "romance": {
+    "title": [
+      "{{romance.season}} in {{title.city}}",
+      "Briefe an {{person.firstName}}",
+      "{{person.firstName}} & {{person.firstName}}",
+      "Der {{romance.adjective}} {{romance.masculine}}",
+      "Die {{romance.adjective}} {{romance.feminine}}",
+      "{{romance.place}} am {{romance.water}}",
+      "Bis {{romance.until}}",
+      "Ein Lied für {{person.firstName}}",
+      "In Liebe, {{person.firstName}}",
+      "{{romance.number}} Sommer mit dir"
+    ],
+    "season": ["Sommer", "Winter", "Sonntag", "Ein Morgen", "Ein Wochenende", "Herbst", "Frühling", "Letzter Abend"],
+    "adjective": ["letzte", "erste", "geheime", "verlorene", "zweite", "vergessene", "lange", "stille"],
+    "masculine": ["Tanz", "Brief", "Kuss", "Walzer", "Abschied", "Antrag", "Sommer", "Blick"],
+    "feminine": ["Liebe", "Melodie", "Umarmung", "Begegnung", "Nacht", "Reise", "Verabredung", "Chance"],
+    "place": ["Die Buchhandlung", "Die Bäckerei", "Das Café", "Der Garten", "Das Hotel", "Der Blumenladen", "Das kleine Haus", "Das Theater"],
+    "water": ["Meer", "Fluss", "See", "Hafen", "Kanal"],
+    "until": ["der Schnee schmilzt", "du dich erinnerst", "zum Morgengrauen", "zum letzten Zug", "wir uns wiedersehen", "die Musik verstummt", "zum Frühling"],
+    "number": ["Zwei", "Drei", "Fünf", "Sieben", "Zehn", "Hundert"],
+    "taglines": [
+      ["Sie trafen sich einmal", "es genügte"],
+      ["Er schrieb ihr jeden Tag", "sie wusste es nie"],
+      ["Zwei Fremde", "ein Sommer"],
+      ["Sie wollte gehen", "er kam zu spät"],
+      ["Der richtige Mensch", "das falsche Jahrzehnt"],
+      ["Jeder Abschied", "ist ein Versprechen"],
+      ["Liebe wartet nicht", "aber sie"],
+      ["Ein Tanz", "ein ganzes Leben"]
+    ]
+  },
+  "animation": {
+    "title": [
+      "{{animation.name}} und der {{animation.adjective}} {{animation.animal}}",
+      "Der {{animation.adjective}} {{animation.animal}}",
+      "Der {{animation.animal}}, der {{animation.deed}}",
+      "Käpt'n {{animation.name}}",
+      "{{animation.name}} auf {{animation.place}}",
+      "Flucht von {{animation.place}}",
+      "{{animation.name}} und das große {{animation.trip}}",
+      "{{animation.name}} rettet {{animation.holiday}}",
+      "Das große {{animation.trip}} auf {{animation.place}}",
+      "{{animation.name}} & {{person.firstName}}"
+    ],
+    "name": ["Knödel", "Krümel", "Brezel", "Pünktchen", "Schnuffel", "Waffel", "Flauschi", "Pfannkuchen", "Zottel", "Möhrchen", "Kaktus", "Purzel"],
+    "adjective": ["mutige", "schläfrige", "unsichtbare", "mürrische", "fliegende", "kichernde", "winzige", "neugierige", "flauschige", "hungrige"],
+    "animal": ["Hase", "Pinguin", "Igel", "Fuchs", "Hamster", "Bär", "Schmetterling", "Tintenfisch", "Maulwurf", "Frosch"],
+    "deed": ["nicht hüpfen konnte", "den Mond stahl", "den Himmel malte", "keine Karotten mochte", "fliegen wollte", "die Landkarte fraß", "zu laut sang", "den Winter vergaß"],
+    "place": ["der Karotteninsel", "der Wolkenburg", "dem Mond", "der Marmeladenalm", "dem Regenbogen", "der Spielzeuginsel"],
+    "trip": ["Abenteuer", "Rennen", "Geheimnis", "Picknick", "Durcheinander", "Fest"],
+    "holiday": ["Weihnachten", "Ostern", "den Winter", "den Wald", "die Ferien", "das Picknick"],
+    "taglines": [
+      ["Kleine Pfoten", "riesiger Ärger"],
+      ["Er ist kein Held", "er hat nur Hunger"],
+      ["Beste Freunde", "schlechtester Plan"],
+      ["Der Wald hat Regeln", "sie hat sie gefressen"],
+      ["Hüpf los", "und versteck dich"],
+      ["Der Himmel ist die Grenze", "er kann nicht fliegen"],
+      ["Immer der Nase nach", "Snacks nicht vergessen"],
+      ["Die Welt ist wild", "Helm auf"]
+    ]
+  },
+  "title": {
+    "city": ["Berlin", "Hamburg", "München", "Köln", "Leipzig", "Dresden", "Bremen", "Heidelberg", "Lübeck", "Nürnberg", "Freiburg", "Rostock", "Potsdam", "Weimar", "Bamberg", "Passau", "Konstanz", "Trier", "Flensburg", "Garmisch", "Wuppertal", "Bonn", "Görlitz", "Sankt Pauli"]
+  },
+  "trailer": {
+    "release": ["Diesen Herbst", "Diesen Sommer", "Demnächst", "Diesen Winter", "Nur im Kino", "Weihnachten im Kino", "Im nächsten Frühjahr", "Ab Donnerstag im Kino", "Ab Oktober im Kino"]
+  },
+  "review": {
+    "text": [
+      "{{review.opening}} {{review.detail}}",
+      "{{review.opening}} {{review.detail}} {{review.ending}}",
+      "{{review.detail}} {{review.ending}}",
+      "{{review.opening}} {{review.ending}}"
+    ],
+    "opening": [
+      "Ich habe nichts erwartet und einen neuen Lieblingsfilm gefunden.",
+      "Zwei Stunden meines Lebens, die ich nie zurückbekomme.",
+      "Die ganze Familie war begeistert, sogar mein Vater.",
+      "Ein langsamer Anfang, aber dranbleiben lohnt sich.",
+      "Endlich ein Film, der sein Publikum ernst nimmt.",
+      "Ich habe ihn an einem Wochenende zweimal gesehen.",
+      "Der Trailer war besser als der Film.",
+      "Nicht perfekt, aber mit viel Herz.",
+      "Dieser Film hat mich überrascht.",
+      "Ich wollte ihn mehr mögen, als ich es tat."
+    ],
+    "detail": [
+      "{actor} trägt jede einzelne Szene.",
+      "Allein der Soundtrack ist das Ticket wert.",
+      "Die Mitte zieht sich, aber die letzten zwanzig Minuten sind großartig.",
+      "Für die Schlussszene verdient {actor} einen Preis.",
+      "Wunderschöne Bilder und ein Drehbuch, das fast mithalten kann.",
+      "Die Handlung hat Löcher, durch die ein Lastwagen passt.",
+      "Ich weiß immer noch nicht, ob {actor} genial oder furchtbar war.",
+      "Die Wendung errät man früh, aber das stört nicht.",
+      "Jede Einstellung sieht aus wie ein Gemälde.",
+      "Die Dialoge sitzen, das Tempo stimmt."
+    ],
+    "ending": [
+      "Popcorn mitnehmen.",
+      "Eine Fortsetzung würde ich sofort ansehen.",
+      "Kann man auch im Fernsehen schauen.",
+      "Unbedingt auf der großen Leinwand ansehen.",
+      "Vier Sterne von mir.",
+      "Mein Nachbar ist eingeschlafen. Ich habe geweint.",
+      "Nur für Fans des Genres.",
+      "Klare Empfehlung.",
+      "Ich habe Fragen.",
+      "Bis zum Abspann sitzen bleiben."
+    ]
+  }
+}
