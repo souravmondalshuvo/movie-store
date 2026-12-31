@@ -38,7 +38,7 @@ export async function playTrailer(element, trailer, onEnd) {
   if (stopped) return stop;
 
   const film = createFilm(scenes);
-  const timeline = createTimeline(scenes, trailer.beatSeconds).eventCallback('onComplete', stop);
+  const timeline = createTimeline(scenes, trailer.beatSeconds, stop);
   const sound = new Player(music).toDestination();
 
   app.stage.addChild(film);
@@ -72,7 +72,7 @@ function createFilm(scenes) {
   return film;
 }
 
-function createTimeline(scenes, beatSeconds) {
+function createTimeline(scenes, beatSeconds, onEnd) {
   const timeline = gsap.timeline({ paused: true });
   let from = new Container();
   let at = 0;
@@ -91,7 +91,8 @@ function createTimeline(scenes, beatSeconds) {
     from = scene.view;
     at += seconds;
   }
-  return timeline.to(from, { alpha: 0, duration: TRANSITION_SECONDS }, at - TRANSITION_SECONDS);
+  timeline.to(from, { alpha: 0, duration: TRANSITION_SECONDS }, at - TRANSITION_SECONDS);
+  return timeline.call(onEnd, null, at);
 }
 
 function playVideo(video, speed) {
