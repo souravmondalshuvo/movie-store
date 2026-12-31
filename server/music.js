@@ -18,12 +18,11 @@ const PROGRESSIONS = [
 ];
 
 // Rhythms of the melody in one bar, in beats.
-const MELODY_BEATS = [
-  [0, 1, 2, 3],
-  [0, 1.5, 2, 3],
-  [0, 0.5, 1, 2, 3],
-  [0, 1, 1.5, 2.5, 3],
-];
+const MELODY_BEATS = {
+  slow: [[0, 2], [0, 3], [0, 1.5]],
+  medium: [[0, 1, 2], [0, 1.5, 2, 3], [0, 2, 3]],
+  fast: [[0, 0.5, 1, 2, 3], [0, 1, 1.5, 2, 3], [0, 0.5, 1.5, 2, 2.5, 3]],
+};
 
 export function createMusic(faker, style, rhythm) {
   const pick = faker.helpers.arrayElement;
@@ -32,15 +31,27 @@ export function createMusic(faker, style, rhythm) {
   const scale = SCALES[pick(style.scales)];
   const note = (step) => root + scale[step % 7] + 12 * Math.floor(step / 7);
 
-  const progression = pick(PROGRESSIONS);
-  const chords = Array.from({ length: bars }, (_, bar) => (bar === bars - 1 ? 0 : progression[bar % 4]));
-  const beats = pick(MELODY_BEATS);
+  const chords = pick(PROGRESSIONS).slice(0, bars - 1);
+  const motif = createMotif(pick, pick(MELODY_BEATS[style.pace]));
+  const melody = chords.flatMap((chord, bar) =>
+    motif.map(({ beat, beats, step }) => ({ beat: bar * 4 + beat, beats, note: note(7 + chord + step) })),
+  );
 
   return {
-    lead: pick(style.leads),
-    chords: chords.map((step) => [step, step + 2, step + 4].map(note)),
-    melody: chords.flatMap((step, bar) =>
-      beats.map((beat) => ({ beat: bar * 4 + beat, note: note(step + 7 + pick([0, 2, 4, 1, 7])) })),
-    ),
+    instruments: { melody: pick(style.leads), ...style.backing },
+    drums: style.drums,
+    cutVolume: style.cutVolume,
+    chords: [...chords, 0].map((step) => [step, step + 2, step + 4].map(note)),
+    melody: [...melody, { beat: (bars - 1) * 4, beats: 4, note: note(7) }],
   };
+}
+
+// A short tune that repeats over every chord. It moves in small steps and rests on notes of the chord.
+function createMotif(pick, beats) {
+  let step = pick([0, 2, 4]);
+  return beats.map((beat, i) => {
+    const steps = beat % 2 === 0 ? [0, 2, 4, 7] : [0, 1, 2, 3, 4, 5, 6];
+    step = pick(steps.filter((next) => Math.abs(next - step) <= 3));
+    return { beat, beats: (beats[i + 1] ?? 4) - beat, step };
+  });
 }
