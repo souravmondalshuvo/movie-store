@@ -1,0 +1,353 @@
+{
+  "name": "English (USA)",
+  "fakerLocales": ["en_US", "en"],
+  "person": {
+    "first_name": {
+      "female": ["Emma", "Olivia", "Grace", "Hannah", "Rachel", "Julia", "Claire", "Natalie", "Vanessa", "Diane", "Laura", "Megan", "Sarah", "Jessica", "Amanda", "Nicole", "Monica", "Teresa", "Angela", "Maya", "Zoe", "Ruby", "Stella", "Naomi", "Audrey", "Evelyn", "Helen", "Rose", "Lucy", "Abigail", "Kate", "Holly", "Paige", "Brooke", "Tara", "Joanna", "Denise", "Gloria", "Carmen", "Simone"],
+      "male": ["James", "Michael", "Robert", "David", "William", "Thomas", "Daniel", "Matthew", "Anthony", "Mark", "Steven", "Andrew", "Kevin", "Brian", "George", "Edward", "Ryan", "Jacob", "Nicholas", "Eric", "Jonathan", "Justin", "Scott", "Brandon", "Benjamin", "Samuel", "Gregory", "Frank", "Patrick", "Jack", "Dennis", "Tyler", "Aaron", "Henry", "Nathan", "Walter", "Marcus", "Leo", "Vincent", "Calvin"]
+    },
+    "last_name": { "generic": ["Anderson", "Bailey", "Barnes", "Bennett", "Brooks", "Bryant", "Butler", "Caldwell", "Campbell", "Carter", "Clark", "Coleman", "Collins", "Cooper", "Crawford", "Cruz", "Davis", "Diaz", "Dixon", "Edwards", "Ellis", "Evans", "Fisher", "Fleming", "Ford", "Foster", "Fox", "Garcia", "Gibson", "Graham", "Grant", "Gray", "Greene", "Griffin", "Hale", "Hamilton", "Harper", "Harris", "Hayes", "Henderson", "Hicks", "Holloway", "Holmes", "Howard", "Hudson", "Hughes", "Hunter", "Jackson", "Jenkins", "Jordan", "Kelly", "Kennedy", "King", "Knight", "Lawson", "Lopez", "Marshall", "Martinez", "Mason", "Mitchell", "Montgomery", "Morgan", "Morris", "Murphy", "Myers", "Nelson", "Newman", "Owens", "Parker", "Patterson", "Perry", "Porter", "Powell", "Price", "Quinn", "Ramirez", "Reed", "Reynolds", "Rivera", "Robinson", "Ross", "Russell", "Sanders", "Shaw", "Simmons", "Stone", "Sullivan", "Taylor", "Thompson", "Torres", "Turner", "Vance", "Walker", "Wallace", "Ward", "Washington", "Watson", "Webb", "Wells", "West", "Whitaker", "Wright"] },
+    "last_name_pattern": { "generic": [{ "value": "{{person.last_name.generic}}", "weight": 1 }] }
+  },
+  "genre": {
+    "horror": "Horror",
+    "thriller": "Thriller",
+    "scifi": "Science Fiction",
+    "fantasy": "Fantasy",
+    "western": "Western",
+    "comedy": "Comedy",
+    "romance": "Romance",
+    "animation": "Animation"
+  },
+  "horror": {
+    "title": [
+      "The {{horror.adjective}} {{horror.place}}",
+      "{{horror.place}} of the {{horror.dead}}",
+      "The {{person.lastName}} {{horror.event}}",
+      "{{horror.event}} at {{horror.nature}} {{horror.site}}",
+      "Don't {{horror.forbidden}}",
+      "The {{horror.dead}} of {{horror.nature}} {{horror.site}}",
+      "{{horror.number}} Nights in the {{horror.place}}",
+      "It Came from the {{horror.place}}",
+      "The {{horror.place}} on {{horror.nature}} {{horror.road}}",
+      "Beneath the {{horror.adjective}} {{horror.place}}"
+    ],
+    "adjective": ["Whispering", "Hollow", "Crimson", "Silent", "Forgotten", "Crooked", "Bleeding", "Sleepless", "Rotten", "Empty", "Howling", "Cursed", "Drowned", "Buried", "Waiting", "Pale"],
+    "place": ["House", "Cellar", "Chapel", "Asylum", "Orchard", "Attic", "Lighthouse", "Orphanage", "Cemetery", "Cabin", "Well", "Nursery", "Motel", "Mansion", "Crypt", "Ward"],
+    "dead": ["Dead", "Damned", "Drowned", "Forgotten", "Faceless", "Hungry", "Unborn", "Sleepless", "Buried", "Nameless", "Restless", "Hollow"],
+    "event": ["Haunting", "Exorcism", "Curse", "Massacre", "Ritual", "Possession", "Tapes", "Séance", "Awakening", "Vanishing", "Sacrifice", "Burial"],
+    "nature": ["Raven", "Willow", "Black", "Harrow", "Crow", "Widow", "Ash", "Bone", "Mercy", "Hollow", "Thorn", "Blood"],
+    "site": ["Creek", "Hill", "Lake", "Falls", "Ridge", "Marsh", "Point", "Woods", "Manor", "Island"],
+    "road": ["Road", "Lane", "Street", "Hill", "Hollow"],
+    "forbidden": ["Open the Attic", "Wake the Children", "Answer the Door", "Look Behind You", "Go Downstairs", "Say Her Name", "Turn Off the Light", "Follow the Music", "Blow Out the Candle", "Trust the Mirror", "Dig There", "Stay the Night"],
+    "number": ["Three", "Five", "Six", "Seven", "Nine", "Thirteen"],
+    "taglines": [
+      ["Some doors were closed", "for a reason"],
+      ["She heard them breathing", "inside the walls"],
+      ["You can leave the house", "it will follow you"],
+      ["Nobody lives there", "nobody alive"],
+      ["The night is long", "and it is hungry"],
+      ["They buried the truth", "it did not stay down"],
+      ["Count the children", "then count again"],
+      ["Keep the lights on", "it won't help"],
+      ["Every town has a secret", "this one has teeth"],
+      ["Say your prayers", "someone is listening"]
+    ]
+  },
+  "thriller": {
+    "title": [
+      "The {{thriller.adjective}} {{thriller.person}}",
+      "{{thriller.time}} in {{title.city}}",
+      "The {{person.lastName}} {{thriller.affair}}",
+      "{{thriller.adjective}} {{thriller.thing}}",
+      "A {{thriller.trouble}} Named {{person.lastName}}",
+      "The Last {{thriller.person}}",
+      "{{thriller.number}} {{thriller.deadline}} to Midnight",
+      "No {{thriller.thing}} for the {{thriller.person}}",
+      "The {{thriller.person}} Who {{thriller.deed}}",
+      "Dead {{thriller.dead}}"
+    ],
+    "adjective": ["Perfect", "Silent", "Double", "Cold", "Broken", "Second", "Final", "Hidden", "False", "Fatal", "Burning", "Missing"],
+    "person": ["Witness", "Informant", "Stranger", "Suspect", "Detective", "Accomplice", "Fugitive", "Widow", "Hostage", "Negotiator", "Liar", "Killer"],
+    "thing": ["Alibi", "Evidence", "Motive", "Verdict", "Confession", "Ransom", "Justice", "Mercy", "Cover", "Escape", "Betrayal", "Trace"],
+    "affair": ["Affair", "Conspiracy", "File", "Verdict", "Deception", "Contract", "Protocol", "Murders", "Heist", "Cover-Up"],
+    "time": ["Midnight", "Blackout", "Manhunt", "Last Train", "Cold Morning", "Murder", "Nightfall", "One Night"],
+    "trouble": ["Killer", "Liar", "Traitor", "Suspect", "Stranger", "Fugitive"],
+    "number": ["Two", "Five", "Seven", "Nine", "Ten", "Twelve"],
+    "deadline": ["Minutes", "Hours", "Steps", "Miles", "Streets"],
+    "deed": ["Lied Twice", "Knew Too Much", "Never Slept", "Vanished", "Came Back", "Saw Everything", "Paid in Blood", "Talked"],
+    "dead": ["Certain", "Reckoning", "Line", "Weight", "Drop", "Ringer", "Silence", "Letter", "Center", "Season"],
+    "taglines": [
+      ["Everyone has an alibi", "nobody has the truth"],
+      ["He saw one face", "it was the wrong one"],
+      ["Trust no one", "least of all her"],
+      ["The police want him", "the killers found him first"],
+      ["One phone call", "changed everything"],
+      ["She has until midnight", "it is 11:42"],
+      ["The case was closed", "the grave was not"],
+      ["You can run", "they own the road"],
+      ["Two people know", "one of them is lying"],
+      ["The perfect crime", "needs a perfect victim"]
+    ]
+  },
+  "scifi": {
+    "title": [
+      "The {{scifi.adjective}} {{scifi.thing}}",
+      "{{scifi.place}} {{scifi.code}}",
+      "Return to {{scifi.world}}",
+      "{{scifi.thing}} of {{scifi.world}}",
+      "Last Signal from {{scifi.world}}",
+      "The {{scifi.world}} {{scifi.event}}",
+      "Beyond the {{scifi.adjective}} {{scifi.place}}",
+      "{{scifi.world}} Rising",
+      "The {{scifi.machine}} Who Dreamed",
+      "{{scifi.number}} Years to {{scifi.world}}"
+    ],
+    "adjective": ["Quantum", "Silent", "Infinite", "Artificial", "Frozen", "Second", "Parallel", "Electric", "Distant", "Orbital", "Forgotten", "Synthetic"],
+    "thing": ["Colony", "Machines", "Horizon", "Signal", "Paradox", "Moon", "Singularity", "Memory", "Armada", "Protocol", "Children", "Engineers"],
+    "place": ["Station", "Sector", "Orbit", "Nebula", "Colony", "Horizon", "Outpost", "Galaxy", "Gate", "Reactor"],
+    "code": ["Zero", "Nine", "Omega", "X", "Thirteen", "Echo", "Seven", "47", "Delta", "Null"],
+    "world": ["Europa", "Kepler", "Proxima", "Titan", "Andromeda", "Vega", "Orion", "Callisto", "Nova Terra", "Epsilon", "Cygnus", "Triton"],
+    "event": ["Incident", "Uprising", "Exodus", "Experiment", "Directive", "Anomaly", "Contact", "Collapse", "Paradox", "Mission"],
+    "machine": ["Android", "Machine", "Robot", "Computer", "Satellite", "Clone"],
+    "number": ["Nine", "Forty", "One Hundred", "Three", "A Thousand", "Twelve"],
+    "taglines": [
+      ["We looked for life", "it was looking for us"],
+      ["Earth was the first", "it will not be the last"],
+      ["They built a mind", "it made a choice"],
+      ["The signal is old", "the sender is not"],
+      ["Time is broken", "someone broke it"],
+      ["Humanity had one ship", "and one secret"],
+      ["The stars went out", "one by one"],
+      ["He woke up", "three hundred years late"],
+      ["The machines obeyed", "until today"],
+      ["There is no way back", "only through"]
+    ]
+  },
+  "fantasy": {
+    "title": [
+      "The {{fantasy.hero}} of {{fantasy.realm}}",
+      "The {{fantasy.metal}} {{fantasy.relic}}",
+      "{{fantasy.relic}} of the {{fantasy.metal}} {{fantasy.creature}}",
+      "The Last {{fantasy.creature}}",
+      "Song of the {{fantasy.metal}} {{fantasy.creature}}",
+      "One {{fantasy.relic}} for {{fantasy.realm}}",
+      "The {{fantasy.creature}} and the {{fantasy.hero}}",
+      "{{fantasy.realm}}: The {{fantasy.metal}} {{fantasy.relic}}",
+      "Daughter of the {{fantasy.creature}}",
+      "The {{fantasy.hero}}'s {{fantasy.relic}}"
+    ],
+    "hero": ["Witch", "Knight", "Heir", "Wanderer", "Sorceress", "Huntress", "King", "Queen", "Shepherd", "Blacksmith", "Oracle", "Apprentice"],
+    "creature": ["Dragon", "Wolf", "Griffin", "Phoenix", "Raven", "Giant", "Unicorn", "Serpent", "Stag", "Wyvern", "Golem", "Kraken"],
+    "metal": ["Silver", "Golden", "Iron", "Crystal", "Obsidian", "Emerald", "Burning", "Frozen", "Moonlit", "Shattered", "Ivory", "Ancient"],
+    "relic": ["Crown", "Sword", "Throne", "Oath", "Key", "Prophecy", "Amulet", "Lantern", "Horn", "Gate", "Spell", "Ring"],
+    "realm": ["Eldermoor", "Ravenhall", "Thornvale", "Mistwood", "Stormhold", "Ashenreach", "Winterfold", "Dawnspire", "Greymere", "Oakenshire", "Silverfen", "Highmoor"],
+    "taglines": [
+      ["The dragon remembers", "the kingdom forgot"],
+      ["A crown was lost", "a girl was found"],
+      ["Magic has a price", "she has already paid"],
+      ["When winter wakes", "legends must rise"],
+      ["One sword was broken", "one oath was not"],
+      ["The old gods sleep", "do not sing"],
+      ["He wanted a home", "he got a throne"],
+      ["Beyond the last mountain", "the world begins"],
+      ["Every legend", "starts with a lie"],
+      ["The forest is alive", "and it is angry"]
+    ]
+  },
+  "western": {
+    "title": [
+      "{{western.metal}} at {{western.town}}",
+      "The {{western.adjective}} {{western.person}}",
+      "{{western.ride}} to {{western.town}}",
+      "The {{western.person}} from {{location.state}}",
+      "A Fistful of {{western.stuff}}",
+      "{{western.number}} {{western.count}} for {{person.lastName}}",
+      "Once Upon a Time in {{western.town}}",
+      "The {{person.lastName}} {{western.gang}}",
+      "Last {{western.event}} in {{western.town}}",
+      "{{western.stuff}} and {{western.stuffToo}}"
+    ],
+    "metal": ["High Noon", "Showdown", "Gunsmoke", "Sundown", "Gold", "Ambush", "Thunder", "Reckoning"],
+    "adjective": ["Lonesome", "Nameless", "Dusty", "Crooked", "Fearless", "Honest", "Wanted", "Restless", "Hanging", "Wild"],
+    "person": ["Gunslinger", "Sheriff", "Outlaw", "Marshal", "Preacher", "Drifter", "Bounty Hunter", "Rancher", "Undertaker", "Gambler"],
+    "ride": ["The Long Ride", "The Last Stagecoach", "Five Horses", "The Dusty Road", "The Night Train", "Back"],
+    "town": ["Dry Creek", "Red Mesa", "Copper Canyon", "Tombstone Flats", "Broken Spur", "Silver Gulch", "Dead Horse Pass", "Coyote Springs", "Laredo Wells", "Buzzard's Rest"],
+    "stuff": ["Bullets", "Silver", "Horses", "Dust", "Whiskey", "Graves", "Aces", "Spurs"],
+    "count": ["Bullets", "Horses", "Graves", "Aces", "Coffins", "Dollars", "Riders", "Days"],
+    "stuffToo": ["Bones", "Gold", "Glory", "Sand", "Blood", "Lies", "Leather", "Smoke"],
+    "number": ["Three", "Six", "Seven", "Nine", "Ten"],
+    "gang": ["Gang", "Brothers", "Posse", "Feud", "Bounty", "Ranch"],
+    "event": ["Duel", "Sunset", "Stand", "Train", "Hanging", "Card Game", "Stagecoach"],
+    "taglines": [
+      ["The law ends here", "he begins"],
+      ["One town", "one bullet left"],
+      ["He came for the gold", "he stayed for revenge"],
+      ["The sheriff is dead", "long live the outlaw"],
+      ["She buried three husbands", "the fourth one ran"],
+      ["At sundown", "somebody falls"],
+      ["Out here", "mercy costs extra"],
+      ["They took his horse", "that was a mistake"],
+      ["No name", "no mercy"],
+      ["The desert keeps", "what it kills"]
+    ]
+  },
+  "comedy": {
+    "title": [
+      "My {{comedy.relative}} the {{comedy.job}}",
+      "{{comedy.number}} {{comedy.crowd}} and a {{comedy.object}}",
+      "How to {{comedy.fail}}",
+      "{{person.firstName}} and {{person.firstName}} Go to {{title.city}}",
+      "The {{comedy.adjective}} {{comedy.job}}",
+      "Honey, I {{comedy.accident}}",
+      "Meet the {{comedy.adjective}} {{comedy.crowd}}",
+      "{{person.firstName}} Gets a {{comedy.object}}",
+      "Who Invited {{person.firstName}}?",
+      "The {{comedy.job}} in My {{comedy.room}}"
+    ],
+    "relative": ["Grandma", "Brother-in-Law", "Ex-Wife", "Uncle", "Roommate", "Mother-in-Law", "Boss", "Cousin", "Stepdad", "Neighbor"],
+    "job": ["Spy", "Dentist", "Wedding Planner", "Astronaut", "Plumber", "Mayor", "Ninja", "Babysitter", "Accountant", "Magician", "Lifeguard", "Yoga Teacher"],
+    "adjective": ["Accidental", "Reluctant", "Fabulous", "Unemployed", "Overqualified", "Clumsy", "Part-Time", "Almost Famous", "Extremely Late", "Fake"],
+    "crowd": ["Bridesmaids", "Dads", "Interns", "Roommates", "Grandpas", "Lawyers", "Neighbors", "Chefs", "Cousins", "Tourists"],
+    "number": ["Two", "Three", "Four", "Five", "Seven", "Twelve"],
+    "object": ["Llama", "Hot Tub", "Goldfish", "Minivan", "Piñata", "Waffle Iron", "Trombone", "Wedding Cake", "Canoe", "Raccoon"],
+    "fail": ["Lose a Wedding", "Fake a Vacation", "Marry Your Dentist", "Ruin Thanksgiving", "Fire Your Family", "Steal a Goose", "Survive a Reunion", "Crash a Funeral", "Quit in Style", "Adopt a Grandpa"],
+    "accident": ["Sold the House", "Married the Mailman", "Broke the Boat", "Lost the Twins", "Bought a Zoo Train", "Burned the Turkey", "Hired My Mother", "Joined a Circus"],
+    "room": ["Garage", "Bathtub", "Kitchen", "Basement", "Pool", "Minivan", "Closet", "Attic"],
+    "taglines": [
+      ["He had one job", "he lost it"],
+      ["The wedding is perfect", "except for the groom"],
+      ["Family is forever", "unfortunately"],
+      ["What could go wrong?", "everything"],
+      ["She has a plan", "it's a terrible plan"],
+      ["This summer", "bring your own disaster"],
+      ["Two best friends", "one tiny car"],
+      ["He told one little lie", "it grew"],
+      ["The boss is away", "the goat is not"],
+      ["Love is blind", "and very clumsy"]
+    ]
+  },
+  "romance": {
+    "title": [
+      "{{romance.season}} in {{title.city}}",
+      "The {{romance.adjective}} {{romance.letter}}",
+      "Letters to {{person.firstName}}",
+      "{{person.firstName}} & {{person.firstName}}",
+      "Love, {{person.firstName}}",
+      "The {{romance.place}} by the {{romance.water}}",
+      "Until {{romance.until}}",
+      "A {{romance.letter}} for {{person.firstName}}",
+      "{{romance.number}} {{romance.season}}s with You",
+      "Before {{romance.before}}"
+    ],
+    "season": ["Summer", "Winter", "Sunday", "Midnight", "Morning", "Evening", "Weekend", "Autumn"],
+    "adjective": ["Last", "Unsent", "First", "Secret", "Lost", "Second", "Forgotten", "Borrowed", "Long", "Quiet"],
+    "letter": ["Dance", "Letter", "Kiss", "Waltz", "Promise", "Song", "Goodbye", "Proposal", "Summer", "Melody"],
+    "place": ["Bookshop", "Bakery", "Cottage", "Café", "Garden", "Hotel", "Flower Shop", "Pier", "Little House", "Theater"],
+    "water": ["Sea", "River", "Lake", "Harbor", "Bay", "Canal"],
+    "until": ["the Snow Melts", "You Remember Me", "Sunrise", "the Last Train", "We Meet Again", "Spring", "the Music Stops", "Tomorrow Comes"],
+    "before": ["You Go", "the Rain", "We Knew", "Paris", "the Wedding", "You Wake", "I Forget", "the Stars Fade"],
+    "number": ["Two", "Three", "Five", "Seven", "Ten", "A Hundred"],
+    "taglines": [
+      ["They met once", "it was enough"],
+      ["He wrote her every day", "she never knew"],
+      ["Some hearts", "take the long way home"],
+      ["Two strangers", "one summer"],
+      ["She was leaving", "he was late"],
+      ["The right person", "the wrong decade"],
+      ["Every goodbye", "is a promise"],
+      ["Love doesn't wait", "but she did"],
+      ["One dance", "one lifetime"],
+      ["They had nothing in common", "except everything"]
+    ]
+  },
+  "animation": {
+    "title": [
+      "{{person.firstName}} and the {{animation.adjective}} {{animation.animal}}",
+      "Captain {{animation.food}}",
+      "The {{animation.adjective}} {{animation.animal}}",
+      "The {{animation.animal}} Who {{animation.deed}}",
+      "{{animation.food}} the {{animation.animal}}",
+      "Escape from {{animation.place}}",
+      "{{animation.food}} Goes to {{animation.place}}",
+      "The Great {{animation.food}} Race",
+      "A Very {{animation.adjective}} {{animation.holiday}}",
+      "{{animation.food}}'s Big {{animation.trip}}"
+    ],
+    "adjective": ["Brave Little", "Sleepy", "Invisible", "Grumpy", "Flying", "Upside-Down", "Giggling", "Tiny", "Curious", "Fluffy", "Sneaky", "Hungry"],
+    "animal": ["Rabbit", "Llama", "Penguin", "Hedgehog", "Squirrel", "Turtle", "Fox", "Octopus", "Hamster", "Butterfly", "Bear", "Owl"],
+    "food": ["Pickles", "Pancake", "Noodle", "Waffles", "Peanut", "Biscuit", "Pumpkin", "Muffin", "Turnip", "Marshmallow", "Pretzel", "Dumpling"],
+    "deed": ["Couldn't Hop", "Stole the Moon", "Painted the Sky", "Lost His Shadow", "Hated Carrots", "Wanted to Fly", "Ate the Map", "Sang Too Loud", "Forgot Winter", "Found a Star"],
+    "place": ["Cloud City", "Carrot Island", "the Moon", "Bubblegum Bay", "the Toy Factory", "Whisker Woods", "Marmalade Mountain", "the Bottom of the Sea"],
+    "holiday": ["Christmas", "Birthday", "Winter", "Picnic", "Halloween", "Monday"],
+    "trip": ["Adventure", "Day Out", "Secret", "Sleepover", "Jump", "Wish", "Parade", "Mistake"],
+    "taglines": [
+      ["Small paws", "huge trouble"],
+      ["He's not a hero", "he's just hungry"],
+      ["The forest has rules", "she ate them"],
+      ["Best friends", "worst plan ever"],
+      ["One tiny seed", "one enormous mess"],
+      ["Get ready to hop", "and hide"],
+      ["The sky is the limit", "he can't fly"],
+      ["Three bullies", "one very big bunny"],
+      ["Follow your nose", "bring a snack"],
+      ["It's a wild world", "wear a helmet"]
+    ]
+  },
+  "title": {
+    "city": ["New York", "Chicago", "Savannah", "Santa Fe", "New Orleans", "Boston", "Las Vegas", "Seattle", "Nashville", "San Francisco", "Memphis", "Philadelphia", "Miami", "Portland", "El Paso", "Charleston", "Detroit", "Brooklyn", "Key West", "Baton Rouge", "Aspen", "Atlantic City", "Malibu", "Kansas City"]
+  },
+  "trailer": {
+    "release": ["This fall", "This summer", "Coming soon", "This winter", "Only in theaters", "In theaters this Christmas", "Next spring", "In theaters everywhere", "This Friday", "Coming this October"]
+  },
+  "review": {
+    "text": [
+      "{{review.opening}} {{review.detail}}",
+      "{{review.opening}} {{review.detail}} {{review.ending}}",
+      "{{review.detail}} {{review.ending}}",
+      "{{review.opening}} {{review.ending}}"
+    ],
+    "opening": [
+      "I expected nothing and got one of my favorite movies.",
+      "Went in blind and came out smiling.",
+      "Two hours of my life I will never get back.",
+      "My whole family loved it, even my father, who hates movies.",
+      "A slow start, but stay with it.",
+      "Finally a film that trusts its audience.",
+      "I watched this twice in one weekend.",
+      "The trailer was better than the movie.",
+      "Not perfect, but it has a big heart.",
+      "This one surprised me.",
+      "I wanted to like it more than I did.",
+      "Best seat-of-your-pants fun in years."
+    ],
+    "detail": [
+      "{actor} carries every single scene.",
+      "The soundtrack alone is worth the ticket.",
+      "The middle drags, but the last twenty minutes are superb.",
+      "{actor} deserves an award for that final scene.",
+      "Beautiful camera work and a script that almost keeps up.",
+      "The plot has holes you could drive a truck through.",
+      "I still can't decide if {actor} was brilliant or terrible.",
+      "Nobody told {actor} what kind of movie this was, and it works.",
+      "The twist is easy to guess, but I did not mind.",
+      "Every shot looks like a painting.",
+      "The dialogue is sharp and the pacing is even sharper.",
+      "The jokes land, the drama mostly does not."
+    ],
+    "ending": [
+      "Bring popcorn.",
+      "I would watch a sequel tomorrow.",
+      "Wait until it is on TV.",
+      "See it on the biggest screen you can find.",
+      "Four stars from me.",
+      "My neighbor fell asleep. I cried.",
+      "Skip it unless you love the genre.",
+      "Already planning to see it again.",
+      "Highly recommended.",
+      "I have questions.",
+      "Worth it for the ending.",
+      "Do not leave before the credits."
+    ]
+  }
+}
