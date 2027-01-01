@@ -49,8 +49,8 @@
 }
 
 .field select,
-.seed {
-  min-width: 13rem;
+.field .seed {
+  min-width: 12rem;
 }
 
 .reviews {
@@ -63,7 +63,7 @@
 }
 
 .form-range {
-  min-width: 8rem;
+  min-width: 6rem;
 }
 
 .form-range::-webkit-slider-runnable-track {
